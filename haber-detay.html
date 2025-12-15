@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Haber Detayı - FutbolArena</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Oswald:wght@600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Aynı header -->
+    <header><!-- index.html'deki header'ı kopyala --></header>
+
+    <main class="container" style="padding: 3rem 0;">
+        <article class="haber-detay">
+            <h1 id="detay-baslik"></h1>
+            <img id="detay-resim" src="" alt="">
+            <p id="detay-tarih"></p>
+            <p id="detay-icerik"></p>
+            <a id="detay-link" href="#" target="_blank" class="devam-oku">Kaynakta Oku →</a>
+        </article>
+    </main>
+
+    <footer><!-- aynı footer --></footer>
+
+    <script>
+        const haber = JSON.parse(localStorage.getItem('seciliHaber'));
+        if (haber) {
+            document.getElementById('detay-baslik').textContent = haber.title;
+            document.getElementById('detay-resim').src = haber.urlToImage || 'images/default.jpg';
+            document.getElementById('detay-tarih').textContent = 'Yayınlanma: ' + new Date(haber.publishedAt).toLocaleString('tr-TR') + ' | Kaynak: ' + haber.source.name;
+            document.getElementById('detay-icerik').textContent = haber.content || haber.description || 'Tam içerik kaynakta mevcut.';
+            document.getElementById('detay-link').href = haber.url;
+        }
+    </script>
+</body>
+</html>

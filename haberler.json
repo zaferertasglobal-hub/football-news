@@ -1,0 +1,38 @@
+[
+    {
+        "id": 1,
+        "baslik": "Fenerbahçe'den Muhteşem Geri Dönüş! Derbide 3-2 Kazandı",
+        "ozet": "Kadıköy'de oynanan derbide Fenerbahçe, 2-0 geriden gelerek Galatasaray'ı 3-2 mağlup etti. Maçın yıldızı Fred oldu.",
+        "tarih": "16 Aralık 2025",
+        "kategori": "Süper Lig",
+        "resim": "images/fbgs.jpg",
+        "manset": true
+    },
+    {
+        "id": 2,
+        "baslik": "Arda Güler Real Madrid'de Gol Krallığına Oynuyor",
+        "ozet": "19 yaşındaki Türk yıldız, son 5 maçta 4 gol atarak dikkatleri üzerine çekti. Ancelotti: 'O bir fenomen'",
+        "tarih": "15 Aralık 2025",
+        "kategori": "Avrupa",
+        "resim": "images/arda.jpg",
+        "manset": false
+    },
+    {
+        "id": 3,
+        "baslik": "A Milli Takımımızın EURO 2028 Elemeleri Kura Çekimi Yapıldı",
+        "ozet": "Türkiye, Almanya, İspanya ve Hollanda ile aynı grupta yer aldı. İlk maç Mart 2026'da.",
+        "tarih": "14 Aralık 2025",
+        "kategori": "Milli Takım",
+        "resim": "images/milli.jpg",
+        "manset": false
+    },
+    {
+        "id": 4,
+        "baslik": "Transfer Bombası: Mbappé Galatasaray'a mı Geliyor?",
+        "ozet": "Fransız medyasına göre dev transfer görüşmeleri başladı. Başkan Dursun Özbek suskun...",
+        "tarih": "13 Aralık 2025",
+        "kategori": "Transfer",
+        "resim": "images/mbappe.jpg",
+        "manset": false
+    }
+]

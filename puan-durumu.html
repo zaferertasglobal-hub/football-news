@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <!-- Aynı head -->
+    <title>Puan Durumu - FutbolArena</title>
+    <!-- style.css aynı -->
+</head>
+<body>
+    <header><!-- aynı --></header>
+
+    <main class="container">
+        <h1 style="text-align:center; color:#ffd700; margin:2rem 0;">Trendyol Süper Lig 2025/2026 Puan Durumu</h1>
+        <table class="puan-tablosu">
+            <thead>
+                <tr>
+                    <th>Sıra</th>
+                    <th>Takım</th>
+                    <th>O</th>
+                    <th>G</th>
+                    <th>B</th>
+                    <th>M</th>
+                    <th>A</th>
+                    <th>Y</th>
+                    <th>Av</th>
+                    <th>P</th>
+                </tr>
+            </thead>
+            <tbody id="puan-body"></tbody>
+        </table>
+    </main>
+
+    <script>
+        fetch('https://www.thesportsdb.com/api/v1/json/3/all_leagues.php') // Önce league id doğrula, ama biliyoruz 4339
+            .then(() => fetch('https://www.thesportsdb.com/api/v1/json/3/lookuptable.php?l=4339&s=2025-2026'))
+            .then(response => response.json())
+            .then(data => {
+                const tbody = document.getElementById('puan-body');
+                data.table.forEach(takim => {
+                    const tr = document.createElement('tr');
+                    tr.innerHTML = `
+                        <td>${takim.intRank}</td>
+                        <td>${takim.strTeam}</td>
+                        <td>${takim.intPlayed}</td>
+                        <td>${takim.intWin}</td>
+                        <td>${takim.intDraw}</td>
+                        <td>${takim.intLoss}</td>
+                        <td>${takim.intGoalsFor}</td>
+                        <td>${takim.intGoalsAgainst}</td>
+                        <td>${takim.intGoalDifference}</td>
+                        <td><strong>${takim.intPoints}</strong></td>
+                    `;
+                    tbody.appendChild(tr);
+                });
+            });
+    </script>
+</body>
+</html>

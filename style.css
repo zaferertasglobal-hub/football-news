@@ -1,0 +1,230 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background: linear-gradient(to bottom, #0e5c2a, #1a8b47);
+    color: #fff;
+    min-height: 100vh;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+header {
+    background: rgba(0, 0, 0, 0.8);
+    padding: 1rem 0;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    backdrop-filter: blur(5px);
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo h1 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 2.2rem;
+    display: inline;
+}
+
+.logo span {
+    color: #ffd700;
+}
+
+.logo i {
+    font-size: 2rem;
+    margin-left: 10px;
+    color: #fff;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 2rem;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1rem;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    transition: all 0.3s;
+}
+
+nav ul li a:hover, nav ul li a.active {
+    background: #ffd700;
+    color: #000;
+}
+
+/* Manşet Bölümü */
+.hero {
+    margin-top: 80px;
+    padding: 4rem 0;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('images/stadyum.jpg') center/cover no-repeat;
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+}
+
+.manset {
+    max-width: 700px;
+    background: rgba(0, 0, 0, 0.7);
+    padding: 2rem;
+    border-radius: 15px;
+    border-left: 8px solid #ffd700;
+}
+
+.manset h2 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    line-height: 1.2;
+}
+
+.manset p {
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+    opacity: 0.9;
+}
+
+.manset span {
+    background: #ffd700;
+    color: #000;
+    padding: 0.5rem 1rem;
+    border-radius: 30px;
+    font-weight: bold;
+}
+
+/* Haber Listesi */
+main {
+    padding: 3rem 0;
+}
+
+.haber-listesi {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 2rem;
+}
+
+.yukleniyor {
+    text-align: center;
+    font-size: 1.5rem;
+    grid-column: 1 / -1;
+}
+
+.haber-karti {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    overflow: hidden;
+    transition: transform 0.4s, box-shadow 0.4s;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.haber-karti:hover {
+    transform: translateY(-15px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+.haber-karti img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.haber-icerik {
+    padding: 1.5rem;
+}
+
+.haber-icerik h2 {
+    font-size: 1.5rem;
+    margin-bottom: 0.8rem;
+    color: #ffd700;
+}
+
+.haber-icerik p {
+    color: #eee;
+    margin-bottom: 1rem;
+}
+
+.tarih-kategori {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.9rem;
+    opacity: 0.8;
+    margin-bottom: 1rem;
+}
+
+.devam-oku {
+    display: inline-block;
+    background: #ffd700;
+    color: #000;
+    padding: 0.7rem 1.2rem;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s;
+}
+
+.devam-oku:hover {
+    background: white;
+    transform: scale(1.05);
+}
+
+footer {
+    background: #000;
+    padding: 2rem 0;
+    text-align: center;
+    margin-top: 3rem;
+}
+
+/* Mobil Uyum */
+@media (max-width: 768px) {
+    .manset h2 {
+        font-size: 2.2rem;
+    }
+    header .container {
+        flex-direction: column;
+    }
+    nav ul {
+        margin-top: 1rem;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    nav ul li {
+        margin: 0.5rem 1rem;
+    }
+}
+.puan-tablosu {
+    width: 100%;
+    border-collapse: collapse;
+    background: rgba(255,255,255,0.1);
+    border-radius: 15px;
+    overflow: hidden;
+}
+.puan-tablosu th, .puan-tablosu td {
+    padding: 1rem;
+    text-align: center;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+}
+.puan-tablosu th {
+    background: #ffd700;
+    color: #000;
+}
